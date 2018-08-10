@@ -1,5 +1,3 @@
-## Visualization Tutorial Development Wiki
-
 **Roadmap & Timeline**:
 * 2018-07: Meetings + determination of content (see notes)
 * 2018-08-11: Develop `requirements.txt` (to Amanda)
