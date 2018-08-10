@@ -1,1 +1,0 @@
-geohackweek 2018
